@@ -1,0 +1,14 @@
+C:\Users\Isaac\Estudos\ImitandoDory\bin\Debug\net10.0\ImitandoDory.exe
+C:\Users\Isaac\Estudos\ImitandoDory\bin\Debug\net10.0\ImitandoDory.deps.json
+C:\Users\Isaac\Estudos\ImitandoDory\bin\Debug\net10.0\ImitandoDory.runtimeconfig.json
+C:\Users\Isaac\Estudos\ImitandoDory\bin\Debug\net10.0\ImitandoDory.dll
+C:\Users\Isaac\Estudos\ImitandoDory\bin\Debug\net10.0\ImitandoDory.pdb
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\ImitandoDory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\ImitandoDory.AssemblyInfoInputs.cache
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\ImitandoDory.AssemblyInfo.cs
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\ImitandoDory.csproj.CoreCompileInputs.cache
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\ImitandoDory.dll
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\refint\ImitandoDory.dll
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\ImitandoDory.pdb
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\ImitandoDory.genruntimeconfig.cache
+C:\Users\Isaac\Estudos\ImitandoDory\obj\Debug\net10.0\ref\ImitandoDory.dll
